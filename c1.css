@@ -1,0 +1,57 @@
+/* ستایلێن گشتی */
+body {
+    background-color: #1a1a1a; /* ره‌نگێ ره‌شێ تاری */
+    color: white; /* ره‌نگێ نڤیسینێ سپی */
+    font-family: 'Cairo', sans-serif; /* بکارئینانا فۆنتێ جوان */
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto; /* په‌ڕه‌یێ بینه‌ ناڤه‌راستێ */
+    padding: 20px;
+}
+
+/* ستایلا ناڤێ به‌شان (پیتزا، پیده‌...) */
+.category-title {
+    color: #f39c12; /* ره‌نگێ زه‌ر/پرته‌قالی */
+    font-size: 3rem; /* مه‌زنکرنا فۆنتی */
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #f39c12;
+    padding-bottom: 10px;
+}
+
+/* ستایلا هه‌ر خارنه‌کێ */
+.menu-item {
+    display: flex; /* ناڤ و بهایێ ل هه‌مبه‌ری ئێك دانه‌ */
+    justify-content: space-between; /* ئێك ل لایێ راستێ و ئێك ل چه‌پێ */
+    align-items: center;
+    padding: 15px 10px;
+    border-bottom: 1px dashed #444; /* هێله‌کا بچڕ بچڕ د بنێ دا */
+    font-size: 1.2rem;
+}
+
+.item-name {
+    font-weight: bold;
+}
+
+.item-price {
+    color: #2ecc71; /* ره‌نگێ بهایێ بکه‌ که‌سك */
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+/* ستایل بۆ شاشێن بچووک (مۆبایل) */
+@media (max-width: 600px) {
+    .category-title {
+        font-size: 2.5rem;
+    }
+    .menu-item {
+        font-size: 1rem;
+    }
+    .item-price {
+        font-size: 1.1rem;
+    }
+}
