@@ -1,0 +1,1975 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- Basic -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <!-- Site Metas -->
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <link rel="shortcut icon" href="images/hinka.png" type="">
+
+  <title> hinka company</title>
+
+  <!-- bootstrap core css -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <!--owl slider stylesheet -->
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <!-- nice select  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css" integrity="sha512-CruCP+TD3yXzlvvijET8wV5WxxEh5H8P4cmz0RFbKK6FlZ2sYl3AEsKlLPHbniXKSrDdFewhbmBK5skbdsASbQ==" crossorigin="anonymous" />
+  <!-- font awesome style -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Custom styles for this template -->
+  <link href="css/style.css?v=2" rel="stylesheet" />
+  <!-- responsive style -->
+   <link href="css/responsive.css" rel="stylesheet" />
+  <!--<link href="css/responsive.css" rel="stylesheet" />-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<style>
+
+.navbar-nav {
+    background-color: transparent !important;
+    background: none !important;
+    border: none !important;
+}
+
+  body {
+     background-color: #222831;
+}
+/* Stîla giştî ya menuyê */
+.menu-container {
+  background-color: #504f4f; /* Rengê paşxanê yê tarî */
+  padding: 10px 0;
+  border-radius: 20px; /* Goşeyên glover */
+  overflow: hidden; /* Ji bo ku her tişt di nav çarçoveyê da bimînit */
+}
+
+.menu-container ul {
+  list-style: none; /* Xalên listê radiket */
+  margin: 0;
+  padding: 0 15px; /* Valahî ji kêlekan */
+  display: flex; /* Hêmanan li kêleka hev rêz diket */
+  overflow-x: auto; /* Dema cih nema, şêwazê scroll (xirandin) çêdibit */
+  -webkit-overflow-scrolling: touch; /* Ji bo scrolleke nerm li ser mobilê */
+}
+
+/* Scrollbar-ê veşêre */
+.menu-container ul::-webkit-scrollbar {
+  display: none;
+}
+
+.menu-container li {
+  margin-right: 10px; /* Dûrahî di navbera hêmanan da */
+}
+
+/* Şêwaza her hêmanekê (Pill) */
+.menu-container li a {
+  display: flex; /* Îkon û nivîs li kêleka hev */
+  align-items: center; /* Îkon û nivîs li navendê (vertîkal) */
+  background-color: #716d6d; /* Rengê pill-an */
+  color: #e0e0e0; /* Rengê nivîsa normal */
+  text-decoration: none;
+  padding: 12px 20px; /* Mezinahiya pill-an */
+  border-radius: 16px; /* Gloveriya pill-an */
+  white-space: nowrap; /* Nahêlit nivîs bişkêt û bê xwarê */
+  font-weight: 500;
+  transition: all 0.3s ease; /* Ji bo efektekê nerm */
+  border: 1px solid #333;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.05); /* Siyeke hundirîn a sivik */
+}
+
+/* Dema mişk diçit ser */
+.menu-container li a:hover {
+  background-color: #3a3a3a;
+  color: #ffffff;
+}
+
+/* Şêwaza hêmana "active" (ya hilbijartî) */
+.menu-container li a.active {
+  background-color: #4CAF50; /* Rengekê kesk (tu şêy sor bikî: #e53935) */
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.5); /* Siyeke derveyî mîna ronahiyê */
+}
+
+/* Şêwaza îkonan */
+.menu-container li a i {
+  margin-right: 8px; /* Dûrahiya navbera îkon û nivîsê */
+  font-size: 1.1em; /* Mezinahiya îkonê */
+}
+
+/* Stîla karta xwarinê ya serekî */
+.food-card {
+  background-color: #282828; /* Heman rengê mენიویێ */
+  border-radius: 16px;      /* Heman gloveriya mენიویێ */
+  overflow: hidden;         /* Gelek giringe da ku wêne ji qeraxan dernekevit */
+  display: flex;
+  flex-direction: column;
+  height: 100%;             /* Da ku hemî kartên د هەمان ڕێزێ دا هەمان بلنداهی هەبیت */
+  transition: all 0.3s ease;
+  border: 1px solid #3a3a3a;
+}
+
+/* Efekta dema mişk diçit ser kartê */
+.food-card:hover {
+  transform: translateY(-5px); /* Kart dê کێمەکێ hilkişit jor */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Stîla بەشێ wênê */
+.food-card .card-img-top img {
+  width: 100%;
+  height: 200px; /* Bilindahiyekê دیارکری (li gora xwe biguherîne) */
+  object-fit: cover; /* Ev nahêlit wêne bitereqit û جوان nîşan didet */
+}
+
+/* Stîla بەشێ naverokê (ناڤ و شرۆڤەکرن) */
+.food-card .card-body {
+  padding: 15px;
+  flex-grow: 1; /* Ev dihêlit ev beş mezin bibit û "footer" her dem li xwarê بیت */
+}
+
+.food-card .card-body h5 {
+  color: #ffffff;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.food-card .card-body p {
+  color: #a0a0a0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Stîla بەشێ dawiyê (بها و دوگما زێدەکرنێ) */
+.food-card .card-footer {
+  display: flex;
+  justify-content: space-between; /* Her تشتەکێ دئێخیتە ئالیەکî */
+  align-items: center;
+  padding: 10px 15px;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-top: 1px solid #3a3a3a;
+}
+
+.food-card .price {
+  color: #4CAF50; /* Heman rengê kesk yê دوگما "active" */
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.food-card .btn-add {
+  background-color: #4CAF50;
+  color: white;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%; /* Da ku bibe بازنە */
+  display: grid;
+  place-items: center; /* Da ku nîşana "+" li ناڤەندێ بیت */
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.food-card .btn-add:hover {
+  background-color: #45a049;
+}
+.menu-container{
+  margin-bottom: 50px;
+}/* ======================================================== */
+/*        کۆدێ تایبەت بۆ شاشێن بچووک (مۆبایل)            */
+/* ======================================================== */
+
+@media (max-width: 768px) {
+
+  /* ڤالاهیێ دئێخینە د ناڤبەرا کارتان دا دەما دکەڤنە بن ئێک */
+  .filters-content .col-sm-6 {
+    margin-bottom: 25px;
+  }
+
+  /* ئەم قەبارێ نڤیسان ل سەر مۆبایلێ بچووکتر لێ دکەین */
+  .food-card .card-body h5 {
+    font-size: 1.1rem; /* کێمەک بچووکتر ژ قەبارێ ئاسایی */
+  }
+
+  .food-card .card-body p {
+    font-size: 0.8rem; /* شرۆڤەکرن ژی بچووکتر */
+  }
+
+  .food-card .price {
+    font-size: 1rem; /* بها ژی */
+  }
+
+  .food-card .btn-add {
+    width: 30px;
+    height: 30px;
+    font-size: 1.2rem;
+  }
+
+  /* ئەگەر مენიو ژی لسەر مۆبایلێ مەزن بوو، ڤێ بکاربینە */
+  .menu-container li a {
+    padding: 10px 15px;
+    font-size: 0.9rem;
+  }
+
+}
+
+</style>
+
+
+
+</head>
+
+<body>
+
+  <div class="hero_area">
+    <div class="bg-box">
+      <img src="images/colo.jpg" alt=""> <!-- ava rsme awli ye pshte ya -->
+    </div>
+    <!-- header section strats -->
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+         <a class="navbar-brand d-flex align-items-center" href="index.html">
+    <!-- Wêneya Logoyê -->
+    <img src="images/hinka.png" alt="Logo" style="height: 150px; margin-right: 10px;">
+    
+    <!-- Nivîsa Logoyê -->
+    <span>
+        Companya Hinka
+    </span>
+</a>
+          
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class=""> </span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul style="background-color: black;" class="navbar-nav  mx-auto ">
+              <li class="nav-item active">
+                <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+              </li>
+             
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+             
+            </ul>
+            <div class="user_option">
+              
+              
+              
+              
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- end header section -->
+    <!-- slider section -->
+    <section class="slider_section ">
+      <div id="customCarousel1" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="container ">
+              <div class="row">
+                <div class="col-md-7 col-lg-6 ">
+                  <div class="detail-box">
+                    <h1 style="font-size:xx-large;">
+                       بخێرھاتن بۆ مالپەرێ کومپانیا هینکا
+           </h1>
+                    <p>
+            ل ڤیرێ دێ شێ هەر پیداویستیەک گرێدای مارکێتا تەڤە ببینێ ب بهایێن گونجای
+           </p>
+                  
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item ">
+           
+          <div class="carousel-item">
+            <div class="container ">
+              <div class="row">
+                <div class="col-md-7 col-lg-6 ">
+                  
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="container">
+          <ol class="carousel-indicators">
+           
+          </ol>
+        </div>
+      </div>
+
+
+      
+    </section>
+    <!-- end slider section -->
+  </div>
+
+
+ <!-- food section -->
+
+  <section class="food_section layout_padding">
+    <div class="container">
+      <div class="heading_container heading_center">
+       
+        <h2 style="color:#ffffff ">
+          ل ڤێرێ تەماشە بکە
+       </h2>
+      </div>
+
+     <!-- ... code before line 181 ... -->
+
+<!-- کۆدێ نوی ب ئایکۆنێن گونجایتر -->
+<div class="menu-container">
+  <ul>
+   <!-- هەمی -->
+<li><a href="#" class="active" data-filter="*"><i class="fas fa-border-all"></i><span>هەمی</span></a></li>
+
+<!-- daliya -->
+<li><a href="#" data-filter=".drinks"><i class="fas fa-glass-whiskey"></i><span>دالیا ڤەخوارن</span></a></li>
+
+<!-- جبس -->
+<li><a href="#" data-filter=".chbs"><i class="fas fa-pepper-hot"></i><span>جبس</span></a></li>
+
+<!-- کێک و بسکیت -->
+<li><a href="#" data-filter=".cake"><i class="fas fa-cake-candles"></i><span>کێک و بسکیت</span></a></li>
+    <!-- مشەکل-->
+<li><a href="#" data-filter=".mshakl"><i class="fas fa-cake-candles"></i><span>مشەکل</span></a></li>
+   
+  </ul>
+</div>
+
+
+    <!-- ... و ب ڤی ئاوایی بۆ هەمی خوارنێن دی -->
+
+  </div>
+</div>
+
+<div class="filters-content">
+  <div class="row">
+
+   <!--        cips           -->
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8269.PNG" alt="بالورینا">
+        </div>
+        <div class="card-body">
+          <h5>بالورینا</h5>
+          <p>
+   ٤٠ عدد 
+          
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8376.PNG" alt="بالورینا">
+        </div>
+        <div class="card-body">
+          <h5>ماریا</h5>
+          <p>
+   ٤٠ عدد 
+          
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8373.PNG" alt="بالورینا">
+        </div>
+        <div class="card-body">
+          <h5>لابوبو</h5>
+          <p>
+   ٤٨ عدد 
+          
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/g1.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تەورێس تاما کچب</h5>
+          <p>
+   ٤٨ عدد 
+          
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/tawrs_limon.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تەورێس تاما لیمون</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+     <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8972.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تەورێس تاما شطه</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+   
+<div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/tawres_pnir.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تەورێس تاما پێنیر</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/tawres_kabab.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تەورێس تاما کەباب</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8040.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تەورێس تاما فلفل</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+     <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8070.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تەورێس تاما ماست و کرفس</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8038.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تەورێس تاما خەل</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+     <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8480.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>لیز کوکتێل</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8048.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تانگو تاما لیمون</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+   
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8050.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تانگو تاما پێنیر</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8049.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تانگو تاما کچب</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8058.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تورتێلا لیمون </h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8059.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تورتێلا پێنیر</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+    <!-- ava bo harse tortela jdida   -->
+     <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8481.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تورتێلا پێنیر</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8483.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تورتێلا فلفل</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8482.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تورتێلا بهارات</h5>
+          <p>
+            ٤٨ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8490.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تورتێلا پێنیر </h5>
+          <p>
+            ٣٦ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8489.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تورتێلا فلفل </h5>
+          <p>
+            ٣٦ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8488.PNg" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تورتێلا بهارات هزاری</h5>
+          <p>
+            ١٢ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8487.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تورتێلا فلفل هزاری</h5>
+          <p>
+            ١٢ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8491.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>تورتێلا </h5>
+          <p>
+            ٨١ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8492.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>جیتوب  </h5>
+          <p>
+            ٨١ عدد 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <!-- end tortela -->
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8089.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>بژار</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8484.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>جبسا فیل</h5>
+          <p>
+            کیس و کارتون
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8090.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>بیکاچو</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+<div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8061.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>شادی شباک</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+    
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8054.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>جیتوب </h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8051.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>برکە فستق (جبس تحین)</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8063.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>جپس بطاط</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <!-- dana dana chips-->
+     <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8326.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>دانە دانە شامیک کچب</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8321.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>دانە دانە شامیک پێنیر</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8320.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>دانە دانە زەر</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8319.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>دانە دانە سور</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8318.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>دانە دانە شین</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+     <!--end dana dana -->
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8273.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>مای کورن گەنموک</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+     <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8479.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>مای کورن کچب</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8270.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>مای کورن گوشت</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8271.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>مای کورن پێنیر</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8274.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>مای کورن شامیک پێنیر</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8275.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>مای کورن شامیک</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8272.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>مای کورن  پیزا</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8485.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>کورکوی فلفل</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 chbs">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8486.PNG" alt="پیتزا">
+        </div>
+        <div class="card-body">
+          <h5>کورکوی پێنیر</h5>
+          <p>
+            
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+
+
+<!--===== cake  ==========-->
+    <div class="col-sm-6 col-lg-4 cake">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8076.PNG" alt="بریانی">
+        </div>
+        <div class="card-body">
+          <h5> بورگەر</h5>
+          <p> ب پێنج تامان</p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+        </div>
+      </div>
+    </div>
+
+
+     <div class="col-sm-6 col-lg-4 cake">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8268.PNG" alt="choko pia">
+        </div>
+        <div class="card-body">
+          <h5>چوکو پای</h5>
+          <p> 1000 </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+        </div>
+      </div>
+    </div>
+
+<div class="col-sm-6 col-lg-4 cake">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8280.PNG" alt="choko pia">
+        </div>
+        <div class="card-body">
+          <h5>مای فای</h5>
+          <p> 1000 </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-sm-6 col-lg-4 cake">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8946.PNG" alt="choko pia">
+        </div>
+        <div class="card-body">
+          <h5>پسکێتا خەمر</h5>
+          <p> </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+        </div>
+      </div>
+    </div>
+
+ <div class="col-sm-6 col-lg-4 cake">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8945.PNG" alt="choko pia">
+        </div>
+        <div class="card-body">
+          <h5>مهیار</h5>
+          <p> </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-sm-6 col-lg-4 cake">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8944.PNG" alt="choko pia">
+        </div>
+        <div class="card-body">
+          <h5>چوکو پروک</h5>
+          <p>  </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-sm-6 col-lg-4 cake">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8934.PNG" alt="choko pia">
+        </div>
+        <div class="card-body">
+          <h5>ستاک</h5>
+          <p>٥٠٠</p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-sm-6 col-lg-4 cake">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8932.PNG" alt="choko pia">
+        </div>
+        <div class="card-body">
+          <h5>دورنا</h5>
+          <p>  </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+        </div>
+      </div>
+    </div>
+    
+     <div class="col-sm-6 col-lg-4 cake">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8930.PNG" alt="choko pia">
+        </div>
+        <div class="card-body">
+          <h5>پسکێت وار</h5>
+          <p>  </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 cake">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8929.PNG" alt="choko pia">
+        </div>
+        <div class="card-body">
+          <h5>روزێنا</h5>
+          <p> </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+        </div>
+      </div>
+    </div>
+   <!-- ============ نموونا ٥: مشەکل ============ -->
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8927.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>غندور</h5>
+          <p></p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+    
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8928.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>بالشتی</h5>
+          <p>١٢ عدد</p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+    
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8931.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>علک یوبی</h5>
+          <p></p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8933.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>شرنقە</h5>
+          <p></p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8935.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>چکلێت شونیز</h5>
+          <p>١٠٠٠</p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8936.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>مساس دیکل</h5>
+          <p>١٠٠٠</p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8937.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>سپیرسا</h5>
+          <p></p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8941.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>بالشتی</h5>
+          <p>٨٠ عدد</p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8942.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>حامس حلو</h5>
+          <p></p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8943.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>نوتێلا</h5>
+          <p></p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8947.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>شونیز</h5>
+          <p>٦ عدد
+            ٦*٧٠٠
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8948.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>ئەناتا</h5>
+          <p></p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 mshakl ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8949.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>شونیز</h5>
+          <p></p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+
+   <!-- ============ نموونا ٥: مشەکل ============ -->
+
+
+
+
+
+    <!-- ============ نموونا ٥: ڤەخارن ============ -->
+   
+      
+      
+      <div class="col-sm-6 col-lg-4 drinks ">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8923.PNG" alt="dalya mshakl">
+        </div>
+        <div class="card-body">
+          <h5>دالیا پاکێت</h5>
+          <p>تاما مشکل و پرتەقال</p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+         </div>
+      </div>
+    </div>
+    
+    <div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8925.PNG" alt="daliya frawl">
+        </div>
+        <div class="card-body">
+          <h5>دالیا پاکێت </h5>
+          <p>
+           تاما ئەنەناس و هنار و مشکل
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8924.PNG" alt="daliya frawl">
+        </div>
+        <div class="card-body">
+          <h5>دالیا پاکێت </h5>
+          <p>
+           تاما فراول و تری
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+    
+    <div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8921.PNG" alt="maysrto">
+        </div>
+        <div class="card-body">
+          <h5>مایسترو</h5>
+          <p>
+            ب پێنج تامان : پرتەقال و خوخ و هنار و تری و مشمش
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+<div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8917.PNG" alt="daliya frawl">
+        </div>
+        <div class="card-body">
+          <h5>دالیا حبیبات</h5>
+          <p>
+           تاما پرتەقال و خوخ
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+<div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8919.PNG" alt="daliya frawl">
+        </div>
+        <div class="card-body">
+          <h5>دالیا قوتیک</h5>
+          <p>
+           فراول و ئەنەناس و مشمش
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8920.PNG" alt="daliya frawl">
+        </div>
+        <div class="card-body">
+          <h5>دالیا قوتیک</h5>
+          <p>
+           پرتەقال و مانگو و تری و هنار
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8922.PNG" alt="daliya frawl">
+        </div>
+        <div class="card-body">
+          <h5>دنیا</h5>
+          <p>
+          تاما پرتەقال و مشکل
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8926.PNG" alt="daliya frawl">
+        </div>
+        <div class="card-body">
+          <h5>توتی </h5>
+          <p>٣٦ عدد
+            <br>
+          تاما پرتەقال و مشکل
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+<div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8918.PNG" alt="daliya frawl">
+        </div>
+        <div class="card-body">
+          <h5>قەهوە</h5>
+          <p>
+          هزاری
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+   
+    <div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8092.PNG" alt="splaSH">
+        </div>
+        <div class="card-body">
+          <h5>سپلاش</h5>
+          <p>
+         500 
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8284.PNG" alt="splaSH">
+        </div>
+        <div class="card-body">
+          <h5>ترابی غازی</h5>
+          <p>
+            500
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+<div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8916.PNG" alt="daliya frawl">
+        </div>
+        <div class="card-body">
+          <h5>سودا لیمون</h5>
+          <p>
+           
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 drinks">
+      <div class="food-card">
+        <div class="card-img-top">
+          <img src="images/IMG_8267.PNG" alt="halib ">
+        </div>
+        <div class="card-body">
+          <h5>حلیب دالیا پاکێت</h5>
+          <p>
+            200 ml<br>
+           تاما فراولێ -تاما موزێ - تاما کەوکەو
+          </p>
+        </div>
+        <div class="card-footer">
+          <span class="price"></span>
+          </div>
+      </div>
+    </div>
+    
+    
+
+    
+    
+
+
+  </div>
+</div>
+  <!-- about section -->
+
+  <section class="about_section layout_padding">
+    <div class="container  ">
+
+      <div class="row">
+        <div class="col-md-6 ">
+          <div class="img-box">
+            <img src="images/bb.png" alt="">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="detail-box">
+            <div class="heading_container">
+              <h2>
+                             بخێرھاتن بۆ مالپەرێ کومپانیا هینکا
+</h2>
+            </div>
+            <p>
+          
+            </p>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end about section -->
+
+  <!-- book section -->
+  <section class="book_section layout_padding">
+    <div class="container">
+      <div class="heading_container">
+        <h2 style="color: rgb(255, 255, 255);" >
+          ناڤ و نیشان 
+        </h2>
+      </div>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="form_container">
+            
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="map_container ">
+            <div id="googleMap"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end book section -->
+
+
+  <!-- footer section -->
+  <footer class="footer_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 footer-col">
+          <div class="footer_contact">
+            <h4>
+              پەیوەندیێت مە
+            </h4>
+            <div class="contact_link_box">
+              <a href="https://www.google.com/maps/place//@37.1582642,42.707324,17z/data=!4m6!1m5!3m4!2zMzfCsDA5JzI5LjgiTiA0MsKwNDInMTguNSJF!8m2!3d37.1582642!4d42.7051353?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D">
+                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                <span>
+      زاخو - فرقێ ، دوماهیا پێشەسازیا ترومبێلا
+                </span>
+              </a>
+              <div>
+                
+                <i class="fa fa-phone" aria-hidden="true"></i>
+                <span>
+                  0750 777 74 99   ژمارا پەیوەندیێ   </span>
+            </div>
+              <div>
+                <i class="fa fa-envelope" aria-hidden="true"></i>
+                <span>
+                  hinkacompany@gmail.com
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 footer-col">
+          <div class="footer_detail">
+            <a href="" class="footer-logo">
+           کومپانیا هینکا  </a>
+            <p style="text-align: center;">
+     بو بازرگانیا گشتی هەمی جورێن پێداویستین مارکێتان 
+     <br>
+     ب کت و کوم و هەرواسا ژ بو مەندوب ە مولان
+            </p>
+            <div class="footer_social">
+  <a href="">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href=""> <!-- ناڤێ خۆ یێ تیکتۆکی بنڤیسە -->
+    <i class="fab fa-tiktok"></i>
+  </a>
+  <a href="https://wa.me/9647507777499">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+          </div>
+        </div>
+        <div class="col-md-4 footer-col">
+          <h4>
+                       ڤەکرن و کارکرن
+
+          </h4>
+          <p style="text-align: center;">
+           ب تنێ روژێن ئەینییا کومپانی گرتیە
+          </p>
+          <p style="text-align: center;">
+               8:00 PM -7:00 AM
+          </p>
+        </div>
+      </div>
+      <div class="footer-info">
+        <p style="text-align: center;">
+          &copy; <span id="displayYear"></span> 
+          <a  href="https://linktr.ee/Yuniss0"></a><br><br>
+          &copy; <span id="displayYear"></span> 
+          <a href="https://linktr.ee/Yuniss0" target="_blank"> developed By yunis</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+  <!-- footer section -->
+
+  <!-- jQery -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <!-- popper js -->
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous">
+  </script>
+  <!-- bootstrap js -->
+  <script src="js/bootstrap.js"></script>
+  <!-- owl slider -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
+  </script>
+  <!-- isotope js -->
+  <script src="https://unpkg.com/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+  <!-- nice select -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+  <!-- custom js -->
+  <script src="js/custom.js?v=3"></script>
+  <!-- Google Map -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCh39n5U-4IoWpsVGUHWdqB6puEkhRLdmI&callback=myMap">
+  </script>
+  <!-- End Google Map -->
+<!-- ============================================== -->
+<!-- ل ڤێرێ کۆدێ JAVASCRIPT بدانە -->
+<!-- ============================================== -->
+<script>
+window.onload = () => {
+  const filterLinks = document.querySelectorAll('.menu-container ul li a');
+  const foodItems = document.querySelectorAll('.filters-content .col-lg-4');
+
+  filterLinks.forEach(link => {
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+
+      filterLinks.forEach(navLink => navLink.classList.remove('active'));
+      link.classList.add('active');
+
+      const filter = link.getAttribute('data-filter');
+
+      foodItems.forEach(item => {
+        if (filter === '*' || item.classList.contains(filter.replace('.', ''))) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    });
+  });
+};
+</script>
+
+</body>
+</html>
